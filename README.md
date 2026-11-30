@@ -6,25 +6,17 @@ A compilation of React Native examples for the course DCIT 26 – Application De
 
 ## Snacks
 
-* https://expo.io
-
-* https://expo.io
-
-* https://expo.io
-
-* https://expo.io
-
-* https://expo.io
-
-* https://expo.io
+* https://snack.expo.dev/@latenightwalk/sellote\_lab1?platform=web
+* https://snack.expo.dev/@latenightwalk/sellote\_lab2?platform=web
+* https://snack.expo.dev/@latenightwalk/sellote\_lab3?platform=web
+* https://snack.expo.dev/@latenightwalk/sellote\_lab4?platform=web
+* https://snack.expo.dev/@latenightwalk/sellote\_lab5?platform=web
+* https://snack.expo.dev/@latenightwalk/sellote\_lab6?platform=web
+* https://snack.expo.dev/@latenightwalk/sellote\_lab7?platform=web
 
 
 
 ## Members (BSCS 3-X)
 
-* Last Name, First Name M.I.
-
-* Last Name, First Name M.I.
-
-
+* Sellote, Adrian Nicolei
 
