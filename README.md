@@ -16,7 +16,7 @@ A compilation of React Native examples for the course DCIT 26 – Application De
 
 
 
-## Members (BSCS 3-X)
+## Members (BSCS 3-4)
 
 * Sellote, Adrian Nicolei
 
